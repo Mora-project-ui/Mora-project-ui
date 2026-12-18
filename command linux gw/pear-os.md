@@ -1,4 +1,4 @@
-# 1. buat benerin seluruh panel biar balik ke sttingan default
+# 1. buat benerin seluruh panel biar balik ke settingan default
 
 ### - Salin file tata letak panel bawaan ke folder user kamu:
 
