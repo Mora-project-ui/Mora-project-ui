@@ -163,8 +163,8 @@
 
 ---
 
-# COMMAND LINUX KU
-[![REPO FILE](https://img.shields.io/badge/Live_Demo-Visit_Site-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://github.com/Mora-project-ui/Mora-project-ui/tree/main/command%20linux%20gw)
+# My Tools & Shortcut 
+[![REPO FILE](https://img.shields.io/badge/Live_Demo-Visit_Site-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://github.com/Mora-project-ui/MyTools-Shortcut)
 
 ---
 
