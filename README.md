@@ -33,6 +33,22 @@
   />
 </p>
 
+
+<div align="center">
+  <h2>🧰 My Tools & Shortcut</h2>
+  <a href="https://github.com/Mora-project-ui/MyTools-Shortcut">
+    <img src="https://img.shields.io/badge/📂_LIHAT_SEMUA-TOOLS_%26_PRESET-238636?style=for-the-badge&labelColor=161B22" alt="Lihat Semua" />
+  </a>
+</div>
+
+---
+
+# 💸 DONATE LEWAT SINI BOSQUE😂 👇👇👇
+
+![Portfolio Preview](https://raw.githubusercontent.com/Mora-project-ui/portfolio/refs/heads/main/assets/donate/QRIS-DONATE-ALL-PAYMENT.jpg)
+
+---
+
 <h3 align="left">Connect with me:</h3>
 
 <p align="left">
@@ -66,6 +82,7 @@
     />
   </a>
 </p>
+
 
 <h3 align="left">Languages and Tools:</h3>
 
@@ -161,15 +178,3 @@
   </a>
 </p>
 
----
-
-# My Tools & Shortcut 
-[![REPO FILE](https://img.shields.io/badge/Live_Demo-Visit_Site-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://github.com/Mora-project-ui/MyTools-Shortcut)
-
----
-
-# 💸 DONATE LEWAT SINI BOSQUE😂 👇👇👇
-
-![Portfolio Preview](https://raw.githubusercontent.com/Mora-project-ui/portfolio/refs/heads/main/assets/donate/QRIS-DONATE-ALL-PAYMENT.jpg)
-
----
