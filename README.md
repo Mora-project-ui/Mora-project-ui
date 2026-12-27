@@ -14,8 +14,8 @@
 ---
 
 ### 🌐 Connect & Portfolio
-* **Portfolio**: [mora-project-ui.github.io/portfolio](https://mora-project-ui.github.io/portfolio/)
-* **Email**: [mramaaljannah@gmail.com](mailto:mramaaljannah@gmail.com)
+* **Portfolio**: [DEMO](https://mora-project-ui.github.io/portfolio/)
+* **Email**: [Send Email](mailto:ramlvoe2005@gmail.com)
 
 ---
 
