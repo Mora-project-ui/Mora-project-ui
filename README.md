@@ -14,10 +14,16 @@
 ---
 
 ### 🌐 Connect & Portfolio
-* **Portfolio**: [DEMO](https://mora-project-ui.github.io/portfolio/)
+* **Portfolio**: [LAGI RUSAK]()
 * **Email**: [Send Email](mailto:ramlvoe2005@gmail.com)
 
----
+<div align="center">
+  <h2>🧰 My Tools & Shortcut</h2>
+  <a href="https://github.com/Mora-project-ui/MyTools-Shortcut">
+    <img src="https://img.shields.io/badge/📂_LIHAT_SEMUA-TOOLS_%26_PRESET-238636?style=for-the-badge&labelColor=161B22" alt="Lihat Semua" />
+  </a>
+</div>
+
 
 > 🐧 *Fun fact: I distro-hop so you don't have to.*
 <h3 align="center">Overall Performance</h3>
@@ -33,19 +39,14 @@
   />
 </p>
 
-
 <div align="center">
-  <h2>🧰 My Tools & Shortcut</h2>
-  <a href="https://github.com/Mora-project-ui/MyTools-Shortcut">
-    <img src="https://img.shields.io/badge/📂_LIHAT_SEMUA-TOOLS_%26_PRESET-238636?style=for-the-badge&labelColor=161B22" alt="Lihat Semua" />
-  </a>
+
+| ![Donate](https://img.shields.io/badge/💸_DONATE-ALL_PAYMENT_QRIS-FF4B4B?style=for-the-badge&labelColor=161B22) |
+| :---: |
+| <img src="https://raw.githubusercontent.com/Mora-project-ui/portfolio/refs/heads/main/assets/donate/QRIS-DONATE-ALL-PAYMENT.jpg" alt="QRIS Donate" width="720" /> |
+| ![Payment Methods](https://img.shields.io/badge/ALL_PAYMENT-DANA_%7C_OVO_%7C_GOPAY_%7C_SHOPEEPAY-161B22?style=flat-square) |
+
 </div>
-
----
-
-# 💸 DONATE LEWAT SINI BOSQUE😂 👇👇👇
-
-![Portfolio Preview](https://raw.githubusercontent.com/Mora-project-ui/portfolio/refs/heads/main/assets/donate/QRIS-DONATE-ALL-PAYMENT.jpg)
 
 ---
 
